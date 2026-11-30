@@ -7,6 +7,8 @@
     )
   ).json();
 
+  let counter = 3;
+
   console.log("fetched data: ", data);
 
   if (window.navigation) {
@@ -16,7 +18,7 @@
 
       if (
         data.find(
-          ({ name, exactChannelURL }) =>
+          ({ exactChannelURL }) =>
             destinationUrl.href === exactChannelURL,
         )
       ) {
@@ -25,7 +27,7 @@
 
       if (destinationUrl.href.includes("youtube.com/watch?v=")) {
         setTimeout(() => {
-          console.log("timeout executed");
+          console.log(`timeout executed with counter: ${counter} seconds`);
 
           try {
             const channelNameSelector = document.querySelectorAll(
@@ -46,17 +48,14 @@
               lowercase,
             });
 
-            if (
-              data.find(
-                ({ name, exactChannelURL }) => name.toLowerCase() === lowercase,
-              )
-            ) {
+            if (data.find(({ name }) => name.toLowerCase() === lowercase)) {
               window.location.href = "https://www.youtube.com";
             }
           } catch (err) {
             console.log(err);
+            counter += 1;
           }
-        }, 4000);
+        }, counter * 1000);
       }
     });
   } else {

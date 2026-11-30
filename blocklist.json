@@ -1,18 +1,10 @@
 [
   {
-    "name": "big5 türkiye",
-    "exactChannelURL": "https://www.youtube.com/@big5turkiye"
-  },
-  {
     "name": "trt spor",
     "exactChannelURL": "https://www.youtube.com/@trtspor"
   },
   {
-    "name": "perma band",
-    "exactChannelURL": "https://www.youtube.com/@PermaOfficial"
-  },
-  {
-    "name": "bein sports türkiye",
+    "name": "beIN SPORTS Türkiye",
     "exactChannelURL": "https://www.youtube.com/@beINSPORTST%C3%BCrkiye"
   },
   {
@@ -24,15 +16,67 @@
     "exactChannelURL": "https://www.youtube.com/@ssport"
   },
   {
-    "name": "katseye",
-    "exactChannelURL": "https://www.youtube.com/@katseyeworld"
+    "name": "Bundesliga",
+    "exactChannelURL": "https://www.youtube.com/@bundesliga"
   },
   {
-    "name": "jisoo",
-    "exactChannelURL": "https://www.youtube.com/@sooyaaa__"
+    "name": "Serie A",
+    "exactChannelURL": "https://www.youtube.com/@seriea"
   },
   {
-    "name": "crush",
-    "exactChannelURL": "https://www.youtube.com/@wearecrushboys"
+    "name": "Premier League",
+    "exactChannelURL": "https://www.youtube.com/@premierleague"
+  },
+  {
+    "name": "LALIGA EA SPORTS",
+    "exactChannelURL": "https://www.youtube.com/@LaLiga"
+  },
+  {
+    "name": "Ligue 1 McDonald's",
+    "exactChannelURL": "https://www.youtube.com/@Ligue1"
+  },
+  {
+    "name": "Akıl Oyunu",
+    "exactChannelURL": "https://www.youtube.com/@AkilOyunu"
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
+  },
+  {
+    "name": "",
+    "exactChannelURL": ""
   }
 ]

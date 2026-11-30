@@ -6,3 +6,9 @@ like seriously tho when i was developing the extension i just thought about havi
 i shouldnt be doing this so let this be just a silly project
 
 sorrrryy again
+
+## FUCK IT IM UTILISING THIS SHIT TO THE FULLEST
+
+imma be honest with you, iim not a big fan of whatevers being watched on our school. so i said fuck it i dont wanna see no bullshit anymore yall are fucked
+
+big5 aint getting banned for certain reasons tho there was this person that i still dont know who it is btw, that blocked it and people were infuriated, so im kinda scared to block it yk
