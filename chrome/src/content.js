@@ -18,8 +18,8 @@
 
       if (
         data.find(
-          ({ name, exactChannelURL }) =>
-            destinationUrl.href === exactChannelURL,
+          ({ name, exact_channel_url }) =>
+            destinationUrl.href === exact_channel_url,
         )
       ) {
         window.location.href = "https://www.youtube.com";
@@ -48,7 +48,7 @@
               lowercase,
             });
 
-            if (data.find(({ name, exactChannelURL }) => name.toLowerCase() === lowercase)) {
+            if (data.find(({ name, exact_channel_url }) => name.toLowerCase() === lowercase)) {
               window.location.href = "https://www.youtube.com";
             }
           } catch (err) {

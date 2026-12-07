@@ -18,8 +18,8 @@
 
       if (
         data.find(
-          ({ exactChannelURL }) =>
-            destinationUrl.href === exactChannelURL,
+          ({ exact_channel_url }) =>
+            destinationUrl.href === exact_channel_url,
         )
       ) {
         window.location.href = "https://www.youtube.com";
